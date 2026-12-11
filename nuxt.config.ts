@@ -48,6 +48,13 @@ export default defineNuxtConfig({
   },
 
   $production: {
+    app: {
+      head: {
+        script: [
+          { 'src': 'https://umami.pll-mrc.com/script.js', 'defer': true, 'data-website-id': '823635ab-e573-470f-8d6b-78b62380fa4e' },
+        ],
+      },
+    },
     site: {
       url: PROD_URL,
     },
