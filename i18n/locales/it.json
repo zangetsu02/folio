@@ -48,5 +48,8 @@
     "libraries": "Librerie e SDK",
     "tools": "Strumenti",
     "themes": "Temi per editor"
+  },
+  "theme": {
+    "switch": "Passa al tema {mode}"
   }
 }

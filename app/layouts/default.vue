@@ -13,7 +13,7 @@ const localePath = useLocalePath()
   <UApp :tooltip="{ delayDuration: 0 }" class="relative">
     <Backdrop />
 
-    <main class="relative z-10 flex min-h-screen flex-col px-5 py-8 sm:px-10 sm:py-12 print:block print:p-0">
+    <main class="relative z-10 flex min-h-screen flex-col overflow-x-clip px-5 pt-8 sm:px-10 sm:pt-12 print:block print:p-0">
       <LayoutGroup id="main-layout">
         <Motion
           layout
@@ -65,6 +65,8 @@ const localePath = useLocalePath()
           </div>
         </Motion>
       </LayoutGroup>
+
+      <RainPanel class="mt-6 print:hidden" />
     </main>
   </UApp>
 </template>
