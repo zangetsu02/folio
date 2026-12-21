@@ -43,8 +43,7 @@ regenerate them with the commands above, don't edit them by hand.
 content/                  site data: MDC pages, projects and CV as JSON
 app/components/content/   components callable from markdown (::hero, ::works…)
 app/components/           everything else in the interface
-app/utils/halftone.ts     the typographic screen, shared by both canvases
-app/utils/noise.ts        the noise field behind the background
+app/utils/halftone.ts     the typographic screen behind the portrait
 server/api/               contact and newsletter endpoints
 scripts/                  generators and layout checks
 docs/superpowers/         specs and plans for each round of work
